@@ -1,5 +1,8 @@
 # Intelligent Data Collection and Validation System
 
+[![CI](https://github.com/trinitysege/intelligent-data-collection-validation-system/actions/workflows/tests.yml/badge.svg)](https://github.com/trinitysege/intelligent-data-collection-validation-system/actions/workflows/tests.yml) [![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=trinitysege%2Fintelligent-data-collection-validation-system&branch=main&mainModule=app.py)
+
+
 An interactive workflow simulation for **Data Collectors**, research assistants and data operations teams. It accepts records from a sample dataset, CSV upload or manual entry, validates fields, detects duplicates and exports clean data with an issue log.
 
 ## Features
@@ -36,3 +39,18 @@ Capture the app showing validation metrics and the issue table as `screenshots/d
 
 ## CI
 GitHub Actions installs dependencies and runs unit tests on pushes and pull requests.
+
+
+## Public browser demo
+
+Use the **Deploy to Streamlit** badge at the top of this README to publish this app from the `main` branch with `app.py` as the entry point. Streamlit Community Cloud will provide the public URL after the deployment completes successfully.
+
+**Deployment checklist**
+
+- Repository: `trinitysege/intelligent-data-collection-validation-system`
+- Branch: `main`
+- Main file: `app.py`
+- Dependencies: `requirements.txt`
+- After deployment, open the public URL in a private browser window and test the complete sample workflow before sharing it with employers.
+
+**Live demo:** Pending first successful Streamlit Community Cloud deployment.
