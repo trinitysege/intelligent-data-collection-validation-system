@@ -1,0 +1,8 @@
+record_id,name,email,source,collected_at
+NG-001,Ada Okafor,ada@example.com,Community survey,2026-12-10
+NG-002,Chidi Bello,chidi@example.org,Partner API,2026-12-11
+NG-003,Amaka Yusuf,AMAKA@example.com,Web form,2026-12-12
+NG-003,Duplicate Record,duplicate@example.com,Web form,2026-12-12
+NG-005,Missing Email,,Community survey,2026-12-13
+NG-006,Chidi Bello,chidi@example.org,Partner API,2026-12-14
+,No Identifier,noid@example.net,Manual form,2026-12-15
