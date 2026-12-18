@@ -1,5 +1,8 @@
 # Intelligent Data Collection and Validation System
 
+
+> **Portfolio directory:** [View the complete AI & Data Work Portfolio](https://github.com/trinitysege/python-data-annotation-validation-tool/blob/main/EMPLOYER_PORTFOLIO.md) for all 12 demonstrations, role mapping and live app links.
+
 [![CI](https://github.com/trinitysege/intelligent-data-collection-validation-system/actions/workflows/tests.yml/badge.svg)](https://github.com/trinitysege/intelligent-data-collection-validation-system/actions/workflows/tests.yml) [![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=trinitysege%2Fintelligent-data-collection-validation-system&branch=main&mainModule=app.py)
 
 
